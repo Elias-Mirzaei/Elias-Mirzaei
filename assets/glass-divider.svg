@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="32" viewBox="0 0 1080 32" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" role="img">
+  <title>Liquid glass divider</title>
+  <desc>A glowing glass line with a travelling water droplet.</desc>
+  <defs>
+    <linearGradient id="divGrad" x1="40" y1="0" x2="1040" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#667EEA" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#667EEA" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#00D4FF"/>
+      <stop offset="82%" stop-color="#764BA2" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#764BA2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="lineGlow" filterUnits="userSpaceOnUse" x="0" y="-14" width="1080" height="60">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>    <radialGradient id="dropBody" cx="36%" cy="30%" r="78%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="32%" stop-color="#CFE4FF" stop-opacity="0.08"/>
+      <stop offset="68%" stop-color="#8FB4FF" stop-opacity="0.05"/>
+      <stop offset="90%" stop-color="#6D8CF0" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E2F2FF" stop-opacity="0.42"/>
+    </radialGradient>
+    <radialGradient id="causticGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BFF4FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#BFF4FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E4EEFF"/>
+      <stop offset="100%" stop-color="#B8D4FF"/>
+    </linearGradient>
+    <filter id="soft2" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <filter id="soft4" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="glow8" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <line x1="40" y1="16" x2="1040" y2="16" stroke="url(#divGrad)" stroke-width="5" opacity="0.28" filter="url(#lineGlow)"/>
+  <line x1="40" y1="16" x2="1040" y2="16" stroke="url(#divGrad)" stroke-width="1.4"/>
+  <circle cx="150" cy="7" r="0.9" fill="#9FD8FF" opacity="0.1"><animate attributeName="opacity" values="0.08;0.7;0.08" dur="3.8s" begin="0.4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></circle>  <circle cx="420" cy="25" r="0.8" fill="#9FD8FF" opacity="0.1"><animate attributeName="opacity" values="0.08;0.6;0.08" dur="5.2s" begin="2.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></circle>  <circle cx="610" cy="8" r="1" fill="#BFE0FF" opacity="0.1"><animate attributeName="opacity" values="0.08;0.7;0.08" dur="4.4s" begin="1.1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></circle>  <circle cx="890" cy="22" r="0.9" fill="#9FD8FF" opacity="0.1"><animate attributeName="opacity" values="0.08;0.6;0.08" dur="5.6s" begin="3.3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></circle>  <circle cx="1015" cy="9" r="0.8" fill="#BFE0FF" opacity="0.1"><animate attributeName="opacity" values="0.08;0.7;0.08" dur="4.0s" begin="2.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></circle>
+  <g>
+    <circle cx="300" cy="16" r="3.8" fill="url(#dropBody)"/>
+    <circle cx="300" cy="16" r="1.9" fill="#00D4FF" opacity="0.5"/>
+    <circle cx="300" cy="16" r="3.8" fill="none" stroke="#6699EE" stroke-opacity="0.8" stroke-width="0.9"/>
+    <circle cx="298.86" cy="14.48" r="0.84" fill="#FFFFFF" opacity="0.95"/>
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="5s" begin="-0.8s" repeatCount="indefinite"/>
+  </g>  <g>
+    <circle cx="740" cy="16" r="3.0" fill="url(#dropBody)"/>
+    <circle cx="740" cy="16" r="1.5" fill="#00D4FF" opacity="0.5"/>
+    <circle cx="740" cy="16" r="3.0" fill="none" stroke="#6699EE" stroke-opacity="0.8" stroke-width="0.9"/>
+    <circle cx="739.1" cy="14.8" r="0.66" fill="#FFFFFF" opacity="0.95"/>
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="6.4s" begin="-3.1s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="60 0;1020 0" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.94;1" dur="9s" repeatCount="indefinite"/>
+    <ellipse cx="0" cy="16" rx="11" ry="7" fill="url(#causticGrad)" opacity="0.5" filter="url(#soft2)"/>
+    <circle cx="0" cy="16" r="6" fill="url(#dropBody)"/>
+    <circle cx="0" cy="16" r="6" fill="none" stroke="#D6EAFF" stroke-opacity="0.4" stroke-width="0.9"/>
+    <ellipse cx="-1.7" cy="13.9" rx="1.7" ry="1.0" fill="#FFFFFF" opacity="0.9" transform="rotate(-24 -1.7 13.9)"/>
+  </g>
+</svg>
